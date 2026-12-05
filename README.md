@@ -11,8 +11,8 @@ Right now I run my own small studio, [Kapejko Studio](https://kapejkostudio.de/e
 | [FindKruszka](https://kapejkostudio.de/findkruszka/) | live map web app for group searches, in use | PHP, SQLite, JS |
 | [car-crm](https://github.com/Kapejkooo/car-crm) | small CRM for a car search ([demo](https://kapejkostudio.de/projects/car-crm/)) | PHP, SQLite, JS |
 | [discord-trading-bot](https://github.com/Kapejkooo/discord-trading-bot) | bot for a trading community I ran for years | Python, SQLite, pytest, Docker |
-| [void-serpent](https://github.com/Kapejkooo/void-serpent) | snake where the walls are a loop | JavaScript |
-| [simple-anomaly](https://github.com/Kapejkooo/simple-anomaly) | tiny creature game, every line commented for beginners | JavaScript |
+| [void-serpent](https://github.com/Kapejkooo/void-serpent) | pixel-art pet snake from my game – the body only follows the path of its head ([demo](https://kapejkostudio.de/projects/void-serpent/)) | JavaScript, Canvas |
+| [simple-anomaly](https://github.com/Kapejkooo/simple-anomaly) | tiny Carrion-like game, every line commented for beginners ([play](https://kapejkostudio.de/projects/simple-anomaly/)) | JavaScript |
 
 **Games**
 
