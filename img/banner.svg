@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Kacper Nowochodzki – software engineer, Hamburg">
+  <rect width="1200" height="220" rx="14" fill="#0d1117"/>
+  <rect x="60" y="150" width="90" height="4" fill="#e0b573"/>
+  <text x="60" y="105" fill="#f4f2ee" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700">Kacper Nowochodzki</text>
+  <text x="60" y="140" fill="#9aa4b2" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22">Software engineer · Python · web · automation · games on the side</text>
+  <text x="1140" y="190" text-anchor="end" fill="#e0b573" font-family="Consolas, monospace" font-size="18">Hamburg · kapejkostudio.de</text>
+</svg>

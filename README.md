@@ -1,3 +1,5 @@
+![Kacper Nowochodzki – software engineer, Hamburg](img/banner.svg)
+
 ### Hi, I'm Kacper 👋
 
 Software engineer from Hamburg. Mostly Python, web backends and automation – and in my free time I make small games.
@@ -29,3 +31,12 @@ MySQL · SQLite · Docker · Azure · Git · pytest · Godot · Unity
 Currently learning: Bash, GitHub Actions, Scrum
 
 **Contact** – via the form on [kapejkostudio.de](https://kapejkostudio.de/en/contact.html). I speak German, Polish and English.
+
+---
+
+<p align="center">
+  <img src="img/snake.gif" width="300" alt="Void Serpent, the Anomaly's pixel-art pet snake">
+  <img src="img/anomaly.gif" width="230" alt="The Anomaly from my game Anomalistics">
+  <img src="img/robot.gif" width="160" alt="Robot boss from the song Fabrication, his eye blinks red">
+</p>
+<p align="center"><sub>From my games: Void Serpent · the Anomaly · the robot boss from "Fabrication"</sub></p>
