@@ -24,8 +24,8 @@ More on [kapejkostudio.de/en/games.html](https://kapejkostudio.de/en/games.html)
 
 **Tools I use**
 
-Python · JavaScript/TypeScript · PHP · SQL · C# · C++ · GDScript
-MySQL · SQLite · Docker · Azure · Git · pytest · Godot · Unity
+Python · JavaScript/TypeScript · PHP · SQL · C# · C++ · GDScript  
+MySQL · SQLite · Docker · Azure · Git · pytest · Godot · Unity  
 Currently learning: Bash, GitHub Actions, Scrum
 
 **Contact** – via the form on [kapejkostudio.de](https://kapejkostudio.de/en/contact.html). I speak German, Polish and English.
